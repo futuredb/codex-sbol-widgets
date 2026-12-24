@@ -1,0 +1,79 @@
+<section data-id="buttons" data-name="Кнопки">
+  <div class="pair">
+    <button class="white" data-try><i data-lucide="plus"></i>Добавить</button>
+    <button class="solid" data-try>Применить</button>
+    <button class="mesh" data-try>Продолжить<i data-lucide="arrow-right"></i></button>
+    <button data-try>Сохранить</button>
+  </div>
+  <button class="wide gap" disabled>Недоступно</button>
+</section>
+<section data-id="icon" data-name="Кнопки с иконками" hidden>
+  <div class="row center">
+    <button class="largeIcon" aria-label="Поиск" data-tooltip="Поиск" data-try><i data-lucide="search"></i></button>
+    <button class="largeIcon" aria-label="Фильтры" data-tooltip="Фильтры" data-try><i data-lucide="sliders-horizontal"></i></button>
+    <button class="largeIcon" aria-label="В избранное" data-tooltip="В избранное" aria-pressed="false"><i data-lucide="heart"></i></button>
+    <button class="largeIcon" aria-label="Закрыть" data-tooltip="Закрыть" data-try><i data-lucide="x"></i></button>
+  </div>
+  <div class="iconPreview" aria-live="polite"></div>
+</section>
+<section data-id="input" data-name="Поля ввода" hidden>
+  <label class="field"><span>Имя <small>Обязательно</small></span><input required autocomplete="off" placeholder="Введите имя"></label>
+  <label class="field"><span>Сумма <small>Необязательно</small></span><input inputmode="decimal" placeholder="0,00 ₽" autocomplete="off"></label>
+  <div class="field"><label for="kr-pass">Пароль <small>Обязательно</small></label>
+    <div class="pass"><input id="kr-pass" type="password" value="Example42" autocomplete="off" required><button aria-pressed="false" aria-label="Показать пароль"><span><i data-lucide="eye"></i></span><span hidden><i data-lucide="eye-off"></i></span></button></div>
+  </div>
+</section>
+<section data-id="otp" data-name="Код подтверждения" hidden>
+  <div class="between"><label for="kr-length">Длина кода</label><div class="counter"><button aria-label="Уменьшить длину"><i data-lucide="minus"></i></button><input id="kr-length" value="6" inputmode="numeric" autocomplete="off"><button aria-label="Увеличить длину"><i data-lucide="plus"></i></button></div></div>
+  <div class="codebox"><div aria-hidden="true"></div><input aria-label="Тестовый код" autocomplete="off" inputmode="numeric" spellcheck="false"></div>
+  <div class="muted between"><span>От 4 цифр</span><output></output></div>
+</section>
+<section data-id="select" data-name="Выпадающий список" hidden>
+  <div class="pick">
+    <span id="kr-label" class="muted">Период</span>
+    <button class="trigger" aria-haspopup="listbox" aria-labelledby="kr-label kr-val" aria-controls="kr-menu" aria-expanded="false"><i data-lucide="calendar-days"></i><span id="kr-val">За месяц</span><i data-lucide="chevron-down"></i></button>
+    <div role="listbox" id="kr-menu" aria-labelledby="kr-label" hidden>
+      <button role="option" aria-selected="false">За неделю<i data-lucide="check"></i></button>
+      <button role="option" aria-selected="true">За месяц<i data-lucide="check"></i></button>
+      <button role="option" aria-selected="false">За год<i data-lucide="check"></i></button>
+    </div>
+  </div>
+</section>
+<section data-id="range" data-name="Ползунок" hidden>
+  <div class="between"><label for="kr-range">Срок</label><output for="kr-range"></output></div>
+  <input type="range" id="kr-range" min="1" max="36" value="12">
+  <div class="between muted"><span>1 месяц</span><span>36 месяцев</span></div>
+</section>
+<section data-id="switch" data-name="Переключатель" hidden>
+  <label class="between switch"><span>Уведомления<small>Сообщать об изменениях</small></span><input type="checkbox" role="switch" checked></label>
+  <label class="between switch"><span>Еженедельный отчёт<small>По понедельникам</small></span><input type="checkbox" role="switch"></label>
+</section>
+<section data-id="tabs" data-name="Переключатель вариантов" hidden>
+  <div class="segments" role="group" aria-label="Период"><button aria-pressed="true">Неделя</button><button aria-pressed="false">Месяц</button><button aria-pressed="false">Год</button></div>
+</section>
+<section data-id="metric" data-name="Карточки показателей" hidden>
+  <article class="metric"><div class="row muted"><i data-lucide="wallet"></i>Общий баланс</div><div class="between"><strong>124 500 ₽</strong><span data-slot="trend"></span></div><div class="row positive"><i data-lucide="trending-up"></i>+4 200 ₽ за месяц</div></article>
+  <div class="pair gap"><article class="metric middle"><div class="row muted"><i data-lucide="target"></i>Цель</div><b>72 %</b></article><article class="metric"><div class="muted">За неделю</div><b>8 420 ₽</b></article></div>
+  <small class="example">Пример данных</small>
+</section>
+<section data-id="list" data-name="Строки данных" hidden>
+  <div class="dataRow"><span class="tile"><i data-lucide="shopping-bag"></i></span><span>Продукты<small>12 покупок</small></span><b>12 450 ₽</b></div>
+  <div class="dataRow"><span data-slot="goal"></span><span>Поездка<small>Накоплено</small></span><b>72 %</b></div>
+  <div class="dataRow"><span class="dot"></span><span>Транспорт</span><b>4 820 ₽</b></div>
+  <small class="example">Пример данных</small>
+</section>
+<section data-id="legend" data-name="Легенда" hidden>
+  <div class="legends">
+    <div class="row"><button aria-pressed="true"><i></i>Доходы</button><button aria-pressed="true"><i></i>Расходы</button></div>
+    <div class="row"><button aria-pressed="true"><i></i>Доходы</button><button aria-pressed="true"><i></i>Расходы</button></div>
+    <div class="pair"><button aria-pressed="true"><i></i><span>Доходы<b>124 500 ₽</b></span></button><button aria-pressed="true"><i></i><span>Расходы<b>62 200 ₽</b></span></button></div>
+  </div><small class="example">Пример данных</small>
+</section>
+<section data-id="info" data-name="Сообщения" hidden>
+  <div class="notice ok"><i data-lucide="circle-check"></i><span>Изменения сохранены</span></div>
+  <div class="notice"><i data-lucide="info"></i><span>Данные за сегодня ещё обновляются. Итог может измениться.</span></div>
+  <div class="notice error"><i data-lucide="circle-alert"></i><span>Проверьте сумму</span></div>
+</section>
+<section data-id="empty" data-name="Пустое состояние" hidden>
+  <div class="empty"><div class="tile"><i data-lucide="chart-column"></i></div><strong>Пока нет данных</strong><small>За этот период операций не было.</small></div>
+</section>

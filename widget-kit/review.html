@@ -1,0 +1,41 @@
+<div id="kit-review-92" lang="ru" class="sbo">
+  <header class="between"><div class="row"><i data-lucide="layers-3"></i><strong>Ревью компонентов</strong></div>
+    <button class="catalogBtn" aria-expanded="false" aria-controls="kr-index"><span id="kr-pos"></span><i data-lucide="list"></i><span class="sr">Все компоненты</span></button>
+  </header>
+  <div class="steps" aria-hidden="true"></div>
+  <nav id="kr-index" aria-label="Компоненты" hidden></nav>
+  <div class="between navrow">
+    <button class="prev round" aria-label="Предыдущий компонент" data-tooltip="Назад (←)"><i data-lucide="chevron-left"></i></button>
+    <h2 aria-live="polite"></h2>
+    <button class="next round" aria-label="Следующий компонент" data-tooltip="Дальше (→)"><i data-lucide="chevron-right"></i></button>
+  </div>
+  <main>
+    <!-- specimens -->
+  </main>
+  <div class="between rating">
+    <div class="row" role="group" aria-label="Оценка">
+      <button data-vote="up" aria-pressed="false"><i data-lucide="thumbs-up"></i>Нравится</button>
+      <button data-vote="down" aria-pressed="false"><i data-lucide="thumbs-down"></i>Не нравится</button>
+    </div>
+    <span class="muted reviewed" aria-live="polite"></span>
+  </div>
+  <textarea class="note" rows="2" placeholder="Что оставить или изменить?" aria-label="Комментарий к компоненту" maxlength="700"></textarea>
+  <div class="between footer">
+    <button class="summary" aria-expanded="false" aria-controls="kr-all"><i data-lucide="messages-square"></i>Все отзывы</button>
+    <button class="copy white" disabled><i data-lucide="copy"></i>Скопировать фидбэк</button>
+  </div>
+  <div class="copyStatus muted" role="status"></div>
+  <textarea id="kr-all" aria-label="Все отзывы для копирования" hidden readonly rows="6"></textarea>
+  <div class="saveStatus muted" role="status"></div>
+</div>
+<style>
+/* kit.css */
+/* review.css */
+</style>
+<script>
+(()=>{
+const root=document.getElementById('kit-review-92');
+/* kit.js */
+/* review.js */
+})();
+</script>

@@ -1,0 +1,146 @@
+{
+  "title": "Население Испании по регионам",
+  "country": "ES",
+  "date": "2026-10-01",
+  "unit": "человек",
+  "provisional": true,
+  "mock": false,
+  "totalPopulation": 49935642,
+  "source": "INE, Estadística Continua de Población",
+  "sourceUrl": "https://www.ine.es/jaxiT3/Tabla.htm?t=59238",
+  "regions": [
+    {
+      "ineCode": "01",
+      "name": "Андалусия",
+      "nameEs": "Andalucía",
+      "type": "autonomous_community",
+      "population": 8791584
+    },
+    {
+      "ineCode": "02",
+      "name": "Арагон",
+      "nameEs": "Aragón",
+      "type": "autonomous_community",
+      "population": 1393486
+    },
+    {
+      "ineCode": "03",
+      "name": "Астурия",
+      "nameEs": "Principado de Asturias",
+      "type": "autonomous_community",
+      "population": 1029426
+    },
+    {
+      "ineCode": "04",
+      "name": "Балеарские острова",
+      "nameEs": "Illes Balears",
+      "type": "autonomous_community",
+      "population": 1268917
+    },
+    {
+      "ineCode": "05",
+      "name": "Канарские острова",
+      "nameEs": "Canarias",
+      "type": "autonomous_community",
+      "population": 2279854
+    },
+    {
+      "ineCode": "06",
+      "name": "Кантабрия",
+      "nameEs": "Cantabria",
+      "type": "autonomous_community",
+      "population": 600599
+    },
+    {
+      "ineCode": "07",
+      "name": "Кастилия и Леон",
+      "nameEs": "Castilla y León",
+      "type": "autonomous_community",
+      "population": 2433641
+    },
+    {
+      "ineCode": "08",
+      "name": "Кастилия-Ла-Манча",
+      "nameEs": "Castilla-La Mancha",
+      "type": "autonomous_community",
+      "population": 2177209
+    },
+    {
+      "ineCode": "09",
+      "name": "Каталония",
+      "nameEs": "Cataluña",
+      "type": "autonomous_community",
+      "population": 8253952
+    },
+    {
+      "ineCode": "10",
+      "name": "Валенсийское сообщество",
+      "nameEs": "Comunitat Valenciana",
+      "type": "autonomous_community",
+      "population": 5602201
+    },
+    {
+      "ineCode": "11",
+      "name": "Эстремадура",
+      "nameEs": "Extremadura",
+      "type": "autonomous_community",
+      "population": 1056760
+    },
+    {
+      "ineCode": "12",
+      "name": "Галисия",
+      "nameEs": "Galicia",
+      "type": "autonomous_community",
+      "population": 2739351
+    },
+    {
+      "ineCode": "13",
+      "name": "Мадрид",
+      "nameEs": "Comunidad de Madrid",
+      "type": "autonomous_community",
+      "population": 7230432
+    },
+    {
+      "ineCode": "14",
+      "name": "Мурсия",
+      "nameEs": "Región de Murcia",
+      "type": "autonomous_community",
+      "population": 1619944
+    },
+    {
+      "ineCode": "15",
+      "name": "Наварра",
+      "nameEs": "Comunidad Foral de Navarra",
+      "type": "autonomous_community",
+      "population": 693687
+    },
+    {
+      "ineCode": "16",
+      "name": "Страна Басков",
+      "nameEs": "País Vasco",
+      "type": "autonomous_community",
+      "population": 2261313
+    },
+    {
+      "ineCode": "17",
+      "name": "Ла-Риоха",
+      "nameEs": "La Rioja",
+      "type": "autonomous_community",
+      "population": 331894
+    },
+    {
+      "ineCode": "18",
+      "name": "Сеута",
+      "nameEs": "Ceuta",
+      "type": "autonomous_city",
+      "population": 84496
+    },
+    {
+      "ineCode": "19",
+      "name": "Мелилья",
+      "nameEs": "Melilla",
+      "type": "autonomous_city",
+      "population": 86896
+    }
+  ]
+}
